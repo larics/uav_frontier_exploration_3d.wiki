@@ -1,7 +1,7 @@
 To demonstrate the use of the frontier-based exploration planner, we present house scenario shown in the figure below.
 The haouse scenario refers to a 30x40x5m space. The vehicle starts from the marked position in the Gazebo world and navigates through the environment to explore the entire space. 
 
-<a href="url"><img src="https://github.com/larics/uav_frontier_exploration_3d/blob/main/figures/gazebo_house.png" height="250" width="300"></a>
+<a href="url"><img src="https://github.com/larics/uav_frontier_exploration_3d/blob/master/figures/gazebo_house.png" height="250" width="300"></a>
 
 For the experiments we use model of the a model of the Kopterworx quadcopter. The quadcopter is equipped with a LiDAR sensor, whose maximum
 range is set to 20m in simulations.
@@ -29,6 +29,6 @@ The exploration progess is shown in the figures below.
 
 The exploration is considered complete when the entire environment is explored and a complete map of the environment is created.
 
-<a href="url"><img src="https://github.com/larics/uav_frontier_exploration_3d/blob/main/figures/house_octomap.png" height="300" width="660"></a>
+<a href="url"><img src="https://github.com/larics/uav_frontier_exploration_3d/blob/master/figures/house_octomap.png" height="300" width="660"></a>
 
 If you want to visualize an already generated OctoMap, visit the [visualization page](https://github.com/larics/uav_frontier_exploration_3d/wiki/Visualization).
