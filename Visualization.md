@@ -5,7 +5,7 @@ cd uav_frontier_exploration_3d/rviz
 rosrun rviz rviz -d cartographer_and_frontier.rviz
 ```
 In the sidebar you can add different displays. 
-If you set the UAV_NAMESPACE to "red" (as explained in the [instruction guide](https://github.com/larics/exploration-datasets/wiki/Installation-Instructions)), in the RViz you can visualize output topics:
+If you set the UAV_NAMESPACE to "red" (as explained in the [instruction guide](https://github.com/larics/uav_frontier_exploration_3d/wiki/Installation-Instructions)), in the RViz you can visualize output topics:
 * ```/red/best_frontier_maker```, type: [Marker](http://docs.ros.org/en/melodic/api/visualization_msgs/html/msg/Marker.html), colour: pink
 * ```/red/occupied_cells_vis_array```, type: [MarkerArray](http://docs.ros.org/en/melodic/api/visualization_msgs/html/msg/MarkerArray.html), colour: blue
 * ```/red/free_cells_vis_array```, type: [MarkerArray](http://docs.ros.org/en/melodic/api/visualization_msgs/html/msg/MarkerArray.html), colour: green
