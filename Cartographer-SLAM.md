@@ -18,9 +18,9 @@ Simply clone both packages into your ROS workspace and build them.
 
 ```sh
 git clone https://github.com/larics/cartographer.git && cd cartographer/
-git checkout erl
+git checkout erl && cd ..
 git clone https://github.com/larics/cartographer_ros.git && cd cartographer_ros/
-git checkout erl
+git checkout erl && cd ..
 catkin build cartographer_rviz
 ```
 Building cartographer_rviz ensures building cartographer_ros_msgs, cartographer, as well as carographer_ros.
