@@ -24,7 +24,7 @@ Add the following lines to your .bashrc/.zshrc file:
 ```sh
 export octomap_DIR=~/your_workspace/src/octomap-1.7.2/octomap/lib/cmake/octomap
 ```
-Make sure that you have sourced bashrc/.zshrc file and that you build in Release. Compile your workspace:
+Make sure that you have sourced .bashrc/.zshrc file and that you build in Release. Compile your workspace:
 
 ```sh
 catkin config --cmake-args -DCMAKE_BUILD_TYPE=Release
