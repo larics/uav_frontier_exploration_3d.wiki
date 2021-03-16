@@ -8,25 +8,22 @@ For SLAM installation instructions please refer to the [Cartographer SLAM](https
 
 Before you clone the repository, make sure you have all the necessary libraries:
 ```sh
-sudo apt-get install python-catkin-tools ros-<distro>-octomap-* libdlib-dev 
+sudo apt-get install python-catkin-tools ros-<distro>-octomap-ros ros-<distro>-octomap-msgs ros-<distro>-octomap-server ros-<distro>-octomap-rviz-plugins ros-<distro>-octomap-mapping libdlib-dev 
 ``` 
 
-Clone the repository into a new ROS workspace.
-Download or clone an older version of the octomap (for instance 1.7.2) into the workspace.
+Clone the following repositories into a workspace.
 
 ```sh
 git clone https://github.com/larics/uav_frontier_exploration_3d.git
 git clone https://github.com/larics/mean_shift_clustering.git
+git clone https://github.com/AnaBatinovic/octomap-1.7.2.git
 ```
 
 Add the following lines to your .bashrc/.zshrc file: 
 
 ```sh
-export UAV_NAMESPACE=red
-export octomap_DIR=~/catkin_ws/src/octomap-1.7.2/octomap/lib/cmake/octomap
+export octomap_DIR=~/your_workspace/src/octomap-1.7.2/octomap/lib/cmake/octomap
 ```
-Notice that you are free to set UAV_NAMESPACE.
-
 Make sure that you have sourced bashrc/.zshrc file and that you build in Release. Compile your workspace:
 
 ```sh
