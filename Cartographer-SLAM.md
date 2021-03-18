@@ -27,7 +27,7 @@ catkin build cartographer_rviz
 ```
 Building cartographer_rviz ensures building cartographer_ros_msgs, cartographer, as well as carographer_ros.
 
-# <a name="Running"></a> Running 3D SLAM
+## <a name="Running"></a> Running 3D SLAM
 We provide **launch** and **config** files in the ```uav_frontier_exploration_3d```.
 
 Before we run SLAM, we set appropriate frames in the .lua file: map_frame, tracking_frame, published_frame and odom_frame.
