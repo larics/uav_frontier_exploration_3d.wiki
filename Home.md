@@ -6,8 +6,6 @@ A robust frontier detection speeds up the exploration process, while a clusterin
 
 The best frontier point to be visited is determined by estimating the benefit of the information gathered by visiting a candidate frontier point. The exploration loop is closed with an autonomous navigation to the selected frontier point, using the map generated through the exploration for trajectory planning and localization. Furthermore, the planner maintains a occupancy map of the environment. This guarantees that paths are only planned within free space, while giving a notion on exploration progress.
 
-To install the necessary packages refer to the [installation guide](https://github.com/larics/uav_frontier_exploration_3d/wiki/Installation-Instructions). In order to find out more about parameters and visualize topics refer to [parameters and topics](https://github.com/larics/uav_frontier_exploration_3d/wiki/Parameters-and-Topics).
-
 ## Contents
 * [Installation Instructions](https://github.com/larics/uav_frontier_exploration_3d/wiki/Installation-Instructions)
 * [Parameters and Topics](https://github.com/larics/uav_frontier_exploration_3d/wiki/Parameters-and-Topics)
