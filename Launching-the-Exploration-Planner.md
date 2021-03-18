@@ -5,22 +5,28 @@ Before you launch the house scenario (shown in [demo](https://github.com/larics/
 ```sh
 <arg name="config_filename" default="$(find uav_frontier_exploration_3d)/config/kopterworx_exploration_sim_house.yaml"/>
 ```
-Finally, set [parameters](https://github.com/larics/uav_frontier_exploration_3d/wiki/Parameters-and-Topics) in **kopterworx_exploration_sim_house.yaml**, remap [topics](https://github.com/larics/uav_frontier_exploration_3d/wiki/Parameters-and-Topics) in the **frontier\_server.launch** and run following:
+Finally, if you **are not using** our simulation setup described in [installation instructions](https://github.com/larics/uav_frontier_exploration_3d/wiki/Installation-Instructions), please set [parameters](https://github.com/larics/uav_frontier_exploration_3d/wiki/Parameters-and-Topics) in **kopterworx_exploration_sim_house.yaml**, remap [topics](https://github.com/larics/uav_frontier_exploration_3d/wiki/Parameters-and-Topics) in the **frontier\_server.launch** before you launch the frontier-based exploration planner. **Otherwise**, you do not need to set your parameters and remap topics because everything is already set.
+
+The frontier-based exploration planner is launched as tmuxinator sessions as follows:
 
 ```sh
-roslaunch uav_frontier_exploration_3d frontier_server.launch
+cd uav_frontier_exploration_3d/scripts/startup
+./start.sh
 ```
-In order to start exploration, call service:
+To find out more about TMUX Keybinds please read [HOWTO.md](https://github.com/lmark1/uav_ros_simulation/blob/main/HOWTO.md).
+
+You should see 6 windows in your tmuxinator session: **roscore**, **gazebo**, **arm&takeoff**, **slam**, **exploration** and **rviz**. 
+In order to start exploration, navigate to **exploration** window and call service prepared in the pane:
 
 ```sh
-rosservice call /red/exploration/toggle "data: true"
+rosservice call /$UAV_NAMESPACE/exploration/toggle "data: true"
 ```
 Now you can [visualize](https://github.com/larics/uav_frontier_exploration_3d/wiki/Visualization) exploration data in RViz.
 
 After the exploration, you can save the generated OctoMap:
 
 ```sh
-rosservice call /red/exploration/save_octomap "{}"
+rosservice call /$UAV_NAMESPACE/exploration/save_octomap "{}"
 ```
 For the large scenario set ```config_filename``` to **kopterworx_exploration_sim_large_env.yaml**.
 
