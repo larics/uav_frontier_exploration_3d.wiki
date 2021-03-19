@@ -1,11 +1,10 @@
-During an unknown area exploration, the frontier-based planner publishes data on a number of topics. The ROS package RViz is used in order to visualize map, voxels (free and occupied) and paths. To start the visualizer, type: 
+During an unknown area exploration, the frontier-based planner publishes data on a number of topics. The ROS package RViz is used in order to visualize map, voxels (free and occupied) and paths. The visualizer is launched in tmuxinator sessions in window **rviz** as: 
 
 ```sh
-cd uav_frontier_exploration_3d/rviz
-rosrun rviz rviz -d cartographer_and_frontier.rviz
+rosrun rviz rviz -d ~/uav_ws/src/uav_frontier_exploration_3d/rviz/cartographer_and_frontier.rviz
 ```
 In the sidebar you can add different displays. 
-If you set the UAV_NAMESPACE to "red" (as explained in the [instruction guide](https://github.com/larics/uav_frontier_exploration_3d/wiki/Installation-Instructions)), in the RViz you can visualize output topics:
+By default the UAV_NAMESPACE is set to "red" (as explained in the [instruction guide](https://github.com/larics/uav_frontier_exploration_3d/wiki/Installation-Instructions)), in the RViz you can visualize output topics:
 * ```/red/best_frontier_maker```, type: [Marker](http://docs.ros.org/en/melodic/api/visualization_msgs/html/msg/Marker.html), colour: pink
 * ```/red/occupied_cells_vis_array```, type: [MarkerArray](http://docs.ros.org/en/melodic/api/visualization_msgs/html/msg/MarkerArray.html), colour: blue
 * ```/red/free_cells_vis_array```, type: [MarkerArray](http://docs.ros.org/en/melodic/api/visualization_msgs/html/msg/MarkerArray.html), colour: green
