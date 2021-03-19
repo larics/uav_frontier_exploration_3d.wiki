@@ -1,5 +1,8 @@
-This package requires the installation of ROS, ideally Melodic (tested). Refer to the ROS tutorials for further information. 
+## Prerequisites
+* This package is tested on [Ubuntu 18.04](http://old-releases.ubuntu.com/releases/18.04.3/), it is assumed you have it installed.
+* This package requires the installation of [ROS Melodic](http://wiki.ros.org/melodic/Installation/Ubuntu) (tested). Refer to the [ROS tutorials](http://wiki.ros.org/ROS/Tutorials) for further information. 
 
+## Installation
 This package contains detailed installation instructions to close the loop with the frontier-based exploration planner, including:
 *  **Gazebo simulation of Ardupilot/PX4 UAV platform**
 *  **Cartographer SLAM**
@@ -19,6 +22,9 @@ After successful Startup, you can proceed with the installation of Cartographer 
 For SLAM installation instructions please refer to the [Cartographer SLAM](https://github.com/larics/uav_frontier_exploration_3d/wiki/Cartographer-SLAM).
 
 ## Installation of path planning and navigation module
+Install all Dependencies from [larics_motion_planning/wiki](https://github.com/larics/larics_motion_planning/wiki/Installation). From the listed [Workspace packages](https://github.com/larics/larics_motion_planning/wiki/Installation) **do not clone** ```topp_ros``` - you have it by default if you followed the installation of Gazebo simulation of Ardupilot/PX4 UAV platform. Clone ```aerial_manipulators``` and ```larics_gazebo_worlds``` following the instructions. 
+
+Finally, clone the repository [larics_motion_planning](https://github.com/larics/larics_motion_planning) and build it using catkin build.
 
 ## Installation of frontier-based exploration planner
 
