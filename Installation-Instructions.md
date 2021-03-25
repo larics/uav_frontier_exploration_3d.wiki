@@ -46,9 +46,11 @@ Add the following line to your .bashrc/.zshrc file:
 ```sh
 export octomap_DIR=~/your_workspace/src/octomap-1.7.2/octomap/lib/cmake/octomap
 ```
-Make sure that you have sourced .bashrc/.zshrc file. Compile your workspace:
+Make sure that you have sourced .bashrc/.zshrc file. 
+
+_**Note:** Please build this package in Debug mode until the bug is resolved:_
 
 ```sh
-catkin build uav_frontier_exploration_3d
+catkin build uav_frontier_exploration_3d --cmake-args -DCMAKE_BUILD_TYPE=Debug
 ``` 
 To run a full simulation and close the loop, you need Gazebo simulation of Ardupilot/PX4 UAV platform, SLAM, the path planning and navigation module, and the frontier-based exploration planner. The exploration planner is launched as tmuxinator sessions as described in [launching the exploration planner](https://github.com/larics/uav_frontier_exploration_3d/wiki/Launching-the-Exploration-Planner/).
