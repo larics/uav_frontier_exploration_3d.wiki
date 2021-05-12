@@ -30,7 +30,7 @@ Finally, clone the repository [larics_motion_planning](https://github.com/larics
 
 Before you clone the repository, make sure you have all the necessary libraries:
 ```sh
-sudo apt-get install python-catkin-tools ros-<distro>-octomap-ros ros-<distro>-octomap-msgs ros-<distro>-octomap-server ros-<distro>-octomap-rviz-plugins ros-<distro>-octomap-mapping libdlib-dev 
+sudo apt-get install python-catkin-tools ros-<distro>-octomap-msgs ros-<distro>-octomap libdlib-dev 
 ``` 
 
 Clone the following repositories into a workspace.
@@ -39,6 +39,7 @@ Clone the following repositories into a workspace.
 git clone https://github.com/larics/uav_frontier_exploration_3d.git
 git clone https://github.com/larics/mean_shift_clustering.git
 git clone https://github.com/AnaBatinovic/octomap-1.7.2.git
+git clone https://github.com/OctoMap/octomap_ros.git
 ```
 
 Add the following line to your .bashrc/.zshrc file: 
