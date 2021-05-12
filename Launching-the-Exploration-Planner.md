@@ -21,6 +21,11 @@ In order to start exploration, navigate to **exploration** window and call servi
 ```sh
 rosservice call /$UAV_NAMESPACE/exploration/toggle "data: true"
 ```
+When exploration starts, the planner calculates the next best goal, and you should see the planned trajectory in RViz. If you want to confirm trajectory and send a UAV to the current next best goal, call service prepared in the pane:
+```sh
+rosservice call /$UAV_NAMESPACE/confirm_trajectory "data: true"
+```
+
 Now you can [visualize](https://github.com/larics/uav_frontier_exploration_3d/wiki/Visualization) exploration data in RViz.
 
 After the exploration, you can save the generated OctoMap:
