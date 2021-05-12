@@ -30,7 +30,7 @@ git clone https://github.com/larics/larics_motion_planning.git
 cd larics_motion_planning
 git checkout 2d3230372e5a0a89
 catkin build larics_motion_planning
-```sh
+```
 
 ## Installation of frontier-based exploration planner
 
