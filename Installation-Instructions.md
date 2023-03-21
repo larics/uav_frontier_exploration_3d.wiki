@@ -15,6 +15,15 @@ If the Docker container is already running (the usual case) simply do:
 ```bash
 ./start_docker.sh
 ```
+
+The frontier-based exploration planner is launched as tmuxinator sessions as follows:
+
+```sh
+cd uav_frontier_exploration_3d/scripts/startup
+./start.sh
+```
+_Please note that Dockerfile is available on branch **devel** and just for exploration without using Cartographer. The Dockerfile for full setup (including Cartographer SLAM) is in progress._
+
 ## Prerequisites
 * This package is tested on [Ubuntu 18.04](http://old-releases.ubuntu.com/releases/18.04.3/), it is assumed you have it installed.
 * This package requires the installation of [ROS Melodic](http://wiki.ros.org/melodic/Installation/Ubuntu) (tested). Refer to the [ROS tutorials](http://wiki.ros.org/ROS/Tutorials) for further information. 
