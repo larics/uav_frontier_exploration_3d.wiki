@@ -1,3 +1,20 @@
+## Installation using Docker
+
+In ```build_docker.sh``` check DOCKERFILE that you want to build.
+Build the ```frontier_exp``` Docker image:
+```bash
+./build_docker.sh
+```
+
+Run the built image as follows:
+```bash
+./run_docker.sh
+```
+
+If the Docker container is already running (the usual case) simply do:
+```bash
+./start_docker.sh
+```
 ## Prerequisites
 * This package is tested on [Ubuntu 18.04](http://old-releases.ubuntu.com/releases/18.04.3/), it is assumed you have it installed.
 * This package requires the installation of [ROS Melodic](http://wiki.ros.org/melodic/Installation/Ubuntu) (tested). Refer to the [ROS tutorials](http://wiki.ros.org/ROS/Tutorials) for further information. 
