@@ -49,6 +49,7 @@ For SLAM installation instructions please refer to the [Cartographer SLAM](https
 
 ## Installation of path planning and navigation module
 Install all Dependencies from [larics_motion_planning/wiki](https://github.com/larics/larics_motion_planning/wiki/Installation). From the listed [Workspace packages](https://github.com/larics/larics_motion_planning/wiki/Installation) **do not clone** ```topp_ros``` - you have it by default if you followed the installation of Gazebo simulation of Ardupilot/PX4 UAV platform. Clone ```aerial_manipulators``` and ```larics_gazebo_worlds``` following the instructions. 
+Checkout to the branch **devel** in ```aerial_manipulators``` package.
 
 Finally, clone the repository [larics_motion_planning](https://github.com/larics/larics_motion_planning):
 ```sh
